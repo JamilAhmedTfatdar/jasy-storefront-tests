@@ -17,7 +17,7 @@
       "id": "BUG-002",
       "title": "Store is still password protected (Opening soon)",
       "severity": "Blocker",
-      "status": "open",
+      "status": "verified",
       "releaseOnly": true,
       "tests": [
         "TC01",
@@ -58,7 +58,7 @@
       "id": "BUG-006",
       "title": "Chat panel content does not load in the Simulator, and a tap did not close it (only a script click did). Check on a real phone once the store is public",
       "severity": "Minor",
-      "status": "open",
+      "status": "verified",
       "tests": [
         "TC50",
         "TC51",

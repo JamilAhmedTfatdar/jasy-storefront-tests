@@ -22,3 +22,6 @@ release/*.txt
 TestPlan/
 scripts/discover-ui.js
 release/phone-interrupted.json
+
+release/chunks/
+release/desktop-before-paced.json
